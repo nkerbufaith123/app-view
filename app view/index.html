@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dual Screen Restaurant UI</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- =============== PHONE 1 =============== -->
+    <div class="phone" id="phone1">
+
+        <!-- HOME SCREEN -->
+        <div class="screen home-screen active" id="home1">
+            <div class="topbar">Home</div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search for places, people etc">
+            </div>
+
+            <div class="categories">
+                <span>Dinner</span>
+                <span>Lunch</span>
+                <span>Dessert</span>
+            </div>
+
+            <div class="card nav-to-details1">
+                <img src="img 1.jpg" alt="">
+                <div class="content">
+                    <h4>Discover hidden cuisines</h4>
+                    <p>Urban Grill • 2 others are coming</p>
+                </div>
+            </div>
+
+            <div class="card nav-to-details1">
+                <img src="img 2.jpg" alt="">
+                <div class="content">
+                    <h4>Discover hidden cuisines</h4>
+                    <p>Urban Grill • Jane Williams</p>
+                </div>
+            </div>
+
+            <div class="bottom-nav">
+                <span>Home</span>
+                <span>Places</span>
+                <span>Bookings</span>
+                <span>Recipes</span>
+                <span>Profile</span>
+            </div>
+        </div>
+
+        <!-- DETAILS SCREEN -->
+        <div class="screen details-screen" id="details1">
+            <div class="topbar">
+                <span class="back-btn" data-back="home1">← Back</span>
+                Urban Grill Place
+            </div>
+
+            <div class="gallery">
+                <img src="img3.jpg" alt="">
+                <img src="des view.jpg" alt="">
+                <img src="img 4.jpg" alt="">
+                <img src="des 2.jpg" alt="">
+            </div>
+
+            <div class="details-buttons">
+                <button>Save</button>
+                <button>Closed</button>
+                <button>Website</button>
+                <button>Call</button>
+            </div>
+
+            <div class="details-text">
+                I just want to go chill at Miami beach today or tomorrow.
+            </div>
+
+            <div class="info-box">
+                Distance: 2.4 miles away<br>
+                Free Parking: Yes
+            </div>
+        </div>
+
+    </div>
+
+    <!-- =============== PHONE 2 =============== -->
+    <div class="phone" id="phone2">
+
+        <!-- HOME (same structure, optional content differences) -->
+        <div class="screen home-screen active" id="home2">
+            <div class="topbar">Home</div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+            </div>
+
+            <div class="categories">
+                <span>Dinner</span><span>Lunch</span><span>Dessert</span>
+            </div>
+
+            <div class="card nav-to-details2">
+                <img src="img 2.jpg" alt="">
+                <div class="content">
+                    <h4>Discover new places</h4>
+                    <p>Urban Grill • Friends</p>
+                </div>
+            </div>
+
+            <div class="bottom-nav">
+                <span>Home</span>
+                <span>Places</span>
+                <span>Bookings</span>
+                <span>Recipes</span>
+                <span>Profile</span>
+            </div>
+        </div>
+
+        <!-- DETAILS -->
+        <div class="screen details-screen" id="details2">
+            <div class="topbar">
+                <span class="back-btn" data-back="home2">← Back</span>
+                Urban Grill Photos
+            </div>
+
+            <div class="gallery">
+                <img src="img 1.jpg" alt="">
+                <img src="img 2.jpg" alt="">
+                <img src="img 4.jpg" alt="">
+                <img src="img3.jpg" alt="">
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

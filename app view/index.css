@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #ffb5d8, #d373e7);
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.layout {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+}
+
+/* PHONE */
+.phone {
+    width: 350px;
+    height: 720px;
+    background: #111;
+    border-radius: 40px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* SCREEN SWITCHING */
+.screen { display: none; height: 100%; }
+.screen.active { display: block; }
+
+/* Top bar */
+.topbar {
+    padding: 20px;
+    color: #fff;
+    font-size: 18px;
+    position: relative;
+}
+
+.back-btn {
+    position: absolute;
+    left: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Search */
+.search-box input {
+    width: 88%;
+    margin: 0 auto;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #222;
+    border: none;
+    color: #ccc;
+    display: block;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+}
+.categories span {
+    background: #222;
+    padding: 8px 15px;
+    border-radius: 20px;
+    color: #ccc;
+    font-size: 13px;
+}
+
+/* Cards */
+.card {
+    width: 88%;
+    margin: 15px auto;
+    background: #1b1b1b;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+.card .content {
+    padding: 10px;
+    color: #fff;
+}
+.card p {
+    font-size: 12px;
+    color: #bbb;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    padding: 10px;
+}
+.gallery img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.details-buttons {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+.details-buttons button {
+    background: #222;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 12px;
+    color: #fff;
+}
+
+.details-text {
+    padding: 10px 15px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.info-box {
+    background: #222;
+    margin: 10px 15px;
+    padding: 12px;
+    border-radius: 12px;
+    color: #ddd;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+}
